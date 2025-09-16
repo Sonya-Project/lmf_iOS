@@ -1,0 +1,6 @@
+framework module Pods_CareershipUX {
+  umbrella header "Pods-CareershipUX-umbrella.h"
+
+  export *
+  module * { export * }
+}
